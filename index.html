@@ -205,7 +205,7 @@ body:has(#home:target) #home { display: block; }
     </nav>
   </div>
 </header>
-<figure class="hero"><div class="cover"><div class="cover-text"><p>What can a monitor catch when it can check its work?</p></div></div></figure><div class="copy"><h2 id="introduction">Introduction</h2>
+<div class="copy"><h2 id="introduction">Introduction</h2>
 <p class="lede">I built an agentic monitoring protocol inspired by <a href="https://docs.google.com/document/d/12kkr1cS3w3B6x0epVc14NEZiXXLW2Fw89S04Idqc4jo/edit?tab=t.0#heading=h.vcupscxj11pd">Tyler Tracy’s Monitor Agent proposal</a> that enables AI monitors to independently investigate suspicious actions, execute computational checks, and adapt their investigations based on what they discover. A passive monitor reads a transcript and assigns a suspicion score. My protocol allows the monitor to actively verify its hypotheses before reaching a judgment.</p>
 <p>Using Ember as the underlying monitoring model, I achieved the following preliminary results:</p>
 <p id="results-table" class="full-width-chart" align="center"><a href="assets/detection-summary.png"><img src="assets/detection-summary.png" width="540" alt="Attack detection by dataset. SLEIGHT (38 attacks): passive 63.65%, agentic 80.42%, gain 16.77 percentage points. LaStraj (21 attacks): passive 80.95%, agentic 85.71%, gain 4.76 percentage points."></a></p>
