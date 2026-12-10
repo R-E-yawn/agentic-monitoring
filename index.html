@@ -55,16 +55,20 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 5px; top: 5px; z-index: 1; background: white; padding: 8px; }
 
-.topnav { margin: 0 0 12px; }
+.topnav { margin: 0 0 16px; }
 .home-btn {
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 4px 12px 4px 10px; border: 1px solid var(--line); border-radius: 999px;
-  font-family: var(--serif); font-size: 14px; font-weight: 600; line-height: 1.4;
-  color: var(--ink-2); background: #fafbfc; text-decoration: none;
-  transition: color .15s ease, background .15s ease, border-color .15s ease;
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 6px 15px 6px 12px; border: 1px solid var(--ink); border-radius: 999px;
+  font-family: var(--serif); font-size: 14.5px; font-weight: 600; line-height: 1.35;
+  color: #fff; background: var(--ink); text-decoration: none;
+  box-shadow: 0 1px 3px rgba(22, 24, 29, .16);
+  transition: background .15s ease, border-color .15s ease, transform .15s ease, box-shadow .15s ease;
 }
-.home-btn:hover, .home-btn:focus-visible { color: var(--ink); background: #eef1f5; border-color: #cfd6df; }
-.home-btn svg { width: 14px; height: 14px; display: block; }
+.home-btn:hover, .home-btn:focus-visible {
+  color: #fff; background: #1552a8; border-color: #1552a8;
+  transform: translateY(-1px); box-shadow: 0 4px 10px rgba(21, 82, 168, .24);
+}
+.home-btn svg { width: 15px; height: 15px; display: block; }
 .masthead { display: flex; align-items: center; gap: 0; }
 .mh-text { flex: 0 0 auto; min-width: 0; width: min(100%, 520px); }
 .mh-me { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; gap: 11px; }
