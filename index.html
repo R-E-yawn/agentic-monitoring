@@ -55,7 +55,8 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 5px; top: 5px; z-index: 1; background: white; padding: 8px; }
 
-.topnav { margin: 0 0 16px; }
+/* Home shares its row with the portrait, so the title sits directly under it */
+.topnav { margin: 0 0 -34px; position: relative; z-index: 1; width: fit-content; }
 .home-btn {
   display: inline-flex; align-items: center; gap: 7px;
   padding: 6px 15px 6px 12px; border: 1px solid var(--ink); border-radius: 999px;
@@ -69,8 +70,8 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
   transform: translateY(-1px); box-shadow: 0 4px 10px rgba(21, 82, 168, .24);
 }
 .home-btn svg { width: 15px; height: 15px; display: block; }
-.masthead { display: flex; align-items: center; gap: 0; }
-.mh-text { flex: 0 0 auto; min-width: 0; width: min(100%, 520px); }
+.masthead { display: flex; align-items: flex-start; gap: 0; }
+.mh-text { flex: 0 0 auto; min-width: 0; width: min(100%, 520px); padding-top: 52px; }
 .mh-me { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; gap: 11px; }
 .byline-row { display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap; margin: 2px 0 4px; }
 .mh-text .byline { font-weight: 600; font-size: 22px; letter-spacing: -.006em; margin: 0 0 4px; }
