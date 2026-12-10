@@ -55,6 +55,16 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 5px; top: 5px; z-index: 1; background: white; padding: 8px; }
 
+.topnav { margin: 0 0 12px; }
+.home-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 12px 4px 10px; border: 1px solid var(--line); border-radius: 999px;
+  font-family: var(--serif); font-size: 14px; font-weight: 600; line-height: 1.4;
+  color: var(--ink-2); background: #fafbfc; text-decoration: none;
+  transition: color .15s ease, background .15s ease, border-color .15s ease;
+}
+.home-btn:hover, .home-btn:focus-visible { color: var(--ink); background: #eef1f5; border-color: #cfd6df; }
+.home-btn svg { width: 14px; height: 14px; display: block; }
 .masthead { display: flex; align-items: center; gap: 0; }
 .mh-text { flex: 0 0 auto; min-width: 0; width: min(100%, 520px); }
 .mh-me { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; gap: 11px; }
@@ -64,6 +74,12 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .repolink { display: inline-flex; align-items: center; gap: 7px; margin: 0; }
 .repolink svg { width: 15px; height: 15px; color: var(--ink); align-self: center; }
 .repolink a { font-size: 15px; font-weight: 600; }
+.avatar-link {
+  display: block; border-radius: 50%;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.avatar-link:hover, .avatar-link:focus-visible { transform: scale(1.025); box-shadow: 0 4px 14px rgba(22, 24, 29, .14); }
+.avatar-link:focus-visible { outline: 2px solid #1552a8; outline-offset: 4px; }
 .avatar {
   width: 176px; height: 176px; border-radius: 50%; object-fit: cover; display: block;
   border: 2px solid var(--ink);
@@ -194,11 +210,11 @@ body:has(#home:target) #home { display: block; }
   body { background: white; }
   .page { padding: 0; }
   .sheet { max-width: none; margin: 0; padding: 0; }
-  .social, .skip { display: none; }
+  .topnav, .social, .skip { display: none; }
   figure { break-inside: avoid; }
   .cover { print-color-adjust: exact; }
 }
-</style></head><body><div class="page"><main id="article" class="sheet"><a href="#introduction" class="skip">Skip to article</a><header class="masthead"><div class="mh-text">
+</style></head><body><div class="page"><main id="article" class="sheet"><a href="#introduction" class="skip">Skip to article</a><nav class="topnav" aria-label="Site navigation"><a class="home-btn" href="https://r-e-yawn.github.io/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5M5.5 9.5V20a1 1 0 0 0 1 1h4v-5.5h3V21h4a1 1 0 0 0 1-1V9.5"/></svg>Home</a></nav><header class="masthead"><div class="mh-text">
     <h1>Agentic Monitoring: A More Effective Protocol for Detecting Cyberattacks</h1>
     <div class="byline-row">
       <p class="byline"><em>by</em> Aryan Tyagi</p>
@@ -209,7 +225,9 @@ body:has(#home:target) #home { display: block; }
     </div>
   </div>
   <div class="mh-me">
-    <img class="avatar" src="assets/aryan.jpg" alt="Aryan Tyagi">
+    <a class="avatar-link" href="https://r-e-yawn.github.io/" title="Aryan Tyagi — Home" aria-label="Aryan Tyagi home page">
+      <img class="avatar" src="assets/aryan.jpg" alt="Aryan Tyagi">
+    </a>
     <nav class="social" aria-label="Contact Aryan Tyagi">
       <a href="https://x.com/Aryan100100" title="@Aryan100100 on X" aria-label="X"
          target="_blank" rel="noopener">
@@ -324,7 +342,9 @@ body:has(#home:target) #home { display: block; }
     </div>
   </div>
   <div class="mh-me">
-    <img class="avatar" src="assets/aryan.jpg" alt="Aryan Tyagi">
+    <a class="avatar-link" href="https://r-e-yawn.github.io/" title="Aryan Tyagi — Home" aria-label="Aryan Tyagi home page">
+      <img class="avatar" src="assets/aryan.jpg" alt="Aryan Tyagi">
+    </a>
     <nav class="social" aria-label="Contact Aryan Tyagi">
       <a href="https://x.com/Aryan100100" title="@Aryan100100 on X" aria-label="X"
          target="_blank" rel="noopener">
